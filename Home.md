@@ -1,2 +1,2 @@
 ## Tartalom
-* [Angular library létrehozása](Angular-library-letrehozasa)
+* [Angular library létrehozása](Angular-library-létrehozása)
