@@ -12,9 +12,9 @@ A parancs hatására létrejön egy új könyvtár (abban a mappában ahonnan a 
 
 A könyvtárban lévő fájlok közül néhányat érdemes kicsit közelebbről is megnézni:
 - [package.json](Angular-package-json-tartalma)
-- [angular.json]()
-- [src/styles.css]()
-- [src/index.html]()
+- [angular.json](Angular-angular-json-tartalma)
+- [src/styles.css](Angular-styles-css)
+- [src/index.html](Angular-index-html)
 
 ***
 [Következő - Csomagok kezelése](Angular-csomagkezelés)

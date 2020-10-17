@@ -30,4 +30,7 @@ Fontos megjegyezni, hogy a parancs a csomagnak nemcsak a *node_modules* könyvt�
 
 ![font-awesome csomag hozzáadva a package.json-jöz](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/AddedFontAwasomeToPackageJson.png "font-awesome csomag hozzáadva a package.json-jöz")
 
-***Megjegyzés:*** A Bootstrap használtához még szükség van egy beállítsra, erről később.
+***Megjegyzés:*** A Bootstrap használtához még a stílusállomány importálásra. [Részletesen...](Angular-styles-css)
+
+***
+[Következő - Komponensek](Angular-komponensek)
