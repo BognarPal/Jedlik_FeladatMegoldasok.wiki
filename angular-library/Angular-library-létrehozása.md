@@ -56,3 +56,6 @@ export class BPModalModule {
   }
  }
 ```
+***
+[Vissza a kezdő oldalra](../Home)
+***
