@@ -8,7 +8,7 @@ ng new e-munkalap
 ```
 A parancs hatására létrejön egy új könyvtár (abban a mappában ahonnan a parancs ki lett adva), aminek a tartalma hasonlóan néz ki mint, az alábbi képen:
 
-![[images/DirectoryAfterNewApp.png]]
+![Alkalmazás könyvtárának tartalma](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/DirectoryAfterNewApp.png "Alkalmazás könyvtárának tartalma")
 
 A könyvtárban lévő fájlok közül néhányat érdemes kicsit közelebbről is megnézni:
 - [package.json](Angular-package-json-tartalma)

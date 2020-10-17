@@ -12,11 +12,11 @@ A parancsot abban a könyvtárban kell kiadni, amelyikben a *package.json* fájl
 
 Az első: *package.json* állomány szerkesztésével:
 
-![Bootstrap hozzáadása a package.json-höz](AddBootsrapToPackageJson.png "Bootstrap hozzáadása a package.json-höz")
+![Bootstrap hozzáadása a package.json-höz](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/AddBootsrapToPackageJson.png "Bootstrap hozzáadása a package.json-höz")
 
 A *package.json* módosításával már nincs meg a szinkron a *node_modules* könyvtár tartalmával ezért le kell futtatni az **npm install** utasítást:
 
-![Csomag sikeres hozzáadása](AddedAPackage.png "Csomag sikeres hozzáadása")
+![Csomag sikeres hozzáadása](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/AddedAPackage.png "Csomag sikeres hozzáadása")
 
 A másik lehetőség a közvetlenül parancssorból történő telepítés:
 ```
@@ -24,10 +24,10 @@ npm install font-awesome
 ```
 Az eredmény annyiben különbözik az előzőtől, hogy megjelenik melyik csomagot adta hozzá, és annak melyik verzióját:
 
-![font-awesome csomag telepítve](AddedFontAwasome.png "font-awesome csomag telepítve")
+![font-awesome csomag telepítve](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/AddedFontAwasome.png "font-awesome csomag telepítve")
 
 Fontos megjegyezni, hogy a parancs a csomagnak nemcsak a *node_modules* könyvtárba történő letöltését végezte el, hanem a *package.json* állományba is bejegyezte az új csomagot:
 
-![font-awesome csomag hozzáadva a package.json-jöz](AddedFontAwasomeToPackageJson.png "font-awesome csomag hozzáadva a package.json-jöz")
+![font-awesome csomag hozzáadva a package.json-jöz](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/AddedFontAwasomeToPackageJson.png "font-awesome csomag hozzáadva a package.json-jöz")
 
 ***Megjegyzés:*** A Bootstrap használtához még szükség van egy beállítsra, erről később.
