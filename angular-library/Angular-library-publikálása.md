@@ -20,6 +20,3 @@ cd dist/bp-modal
 npm pack
 npm publish --access public
 ```
-***
-[Vissza a kezdő oldalra](../Home)
-***

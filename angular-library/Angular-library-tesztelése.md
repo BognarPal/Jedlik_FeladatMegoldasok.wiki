@@ -27,6 +27,3 @@ Futtatás:
 ```
 ng serve testapp
 ```
-***
-[Vissza a kezdő oldalra](../Home)
-***
