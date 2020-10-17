@@ -1,0 +1,20 @@
+## Új alkalmazás létrehozása
+
+A leírás során egy e-munkalap nevű alkalmazáson keresztül kerülnek bemutatásra az egyes nyelvi elemek, lehetőségek. A kész alkalmazás forráskódja ugyanebben a repoban megtalálható.
+
+Alkalmazás létrehozása:
+```
+ng new e-munkalap
+```
+A parancs hatására létrejön egy új könyvtár (abban a mappában ahonnan a parancs ki lett adva), aminek a tartalma hasonlóan néz ki mint, az alábbi képen:
+
+![Alkalmazás könyvtárának tartalma](DirectoryAfterNewApp.png "Alkalmazás könyvtárának tartalma")
+
+A könyvtárban lévő fájlok közül néhányat érdemes kicsit közelebbről is megnézni:
+- [package.json](Angular-package-json-tartalma)
+- [angular.json]()
+- [src/styles.css]()
+- [src/index.html]()
+
+***
+[Következő - Csomagok kezelése](Angular-csomagkezelés)
