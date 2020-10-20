@@ -6,7 +6,7 @@ Alkalmazás létrehozása:
 ```
 ng new e-munkalap
 ```
-A parancs hatására létrejön egy új könyvtár (abban a mappában ahonnan a parancs ki lett adva), aminek a tartalma hasonlóan néz ki mint, az alábbi képen:
+A parancs (amelynek a lehetnek [paraméterei](https://angular.io/cli/new#ng-new) is) hatására létrejön egy új könyvtár (abban a mappában ahonnan a parancs ki lett adva), aminek a tartalma hasonlóan néz ki mint, az alábbi képen:
 
 ![Alkalmazás könyvtárának tartalma](https://raw.githubusercontent.com/BognarPal/Jedlik_FeladatMegoldasok/master/wikiImages/DirectoryAfterNewApp.png "Alkalmazás könyvtárának tartalma")
 
