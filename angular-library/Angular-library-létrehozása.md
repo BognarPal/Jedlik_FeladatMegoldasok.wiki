@@ -30,7 +30,7 @@ bp-modal/src/package.json:
 }
 ```
 ***
-Ahhoz, hogy pl. az *ngIf és *ngFor direktívákat is használni lehssen a bp-modal.module.ts-ben inportálni kell a *BrowserModule*-t:
+Ahhoz, hogy pl. az *ngIf és *ngFor direktívákat is használni lehessen a bp-modal.module.ts-ben inportálni kell a *BrowserModule*-t:
 ```
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
