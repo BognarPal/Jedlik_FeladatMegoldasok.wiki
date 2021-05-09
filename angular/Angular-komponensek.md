@@ -9,7 +9,7 @@ Az "első" komponens, az alkalmazással együtt létrejön. Maga komponens több
 - app.component.spec.ts
 
 Az app.component.ts fájl tartalma:
-```
+```ts
 import { Component } from '@angular/core';
 
 @Component({
@@ -31,7 +31,7 @@ Az, hogy ez az osztály egy komponenst definiál a *[@Component](https://angular
 A *[@Component](https://angular.io/api/core/Component)* dekorátoron belül más jellemzők is megadhatók, ezek közül kettőt emelnék ki:
 - [template](https://angular.io/api/core/Component#template): a *templateurl* alternatívájaként használható. Ennél az opciónál meg lehet adni a komponens megjelenítését végző HTML kódot. Megadható több soros kód is, ebben az esetben a **'** karakter helyett a **`** kerektert kell használni a szöveg elején és végén.
 - [styles](https://angular.io/api/core/Component#styles): a *styleUrls* alternatívája, egy string tömbben megadhatók a komponensre vonatkozó stílusbeállítások. Pl.:
-```
+```ts
 styles: [
   'h1 { font-weight: normal; }',
   'h2 { text-align: center; color: blue; } 
@@ -64,7 +64,7 @@ Létrejött négy fájl:
 - spec.ts állomány. Ez az alkalmazás automatikus teszteléséhez szükséges, amennyiben az programhoz készülni fog ilyen.
 
 A négy létrejött állományon kívül az üzenet szerint az *app.module.ts* állomány is módosult:
-```
+```ts
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 
@@ -92,7 +92,7 @@ A változás ami az állományban történt az az, hogy az angular "bejegyezte" 
 ### Komponens beágyazása
 
 A most létrehozott *teszt.component.ts* állomány tartalma:
-```
+```ts
 import { Component, OnInit } from '@angular/core';
 
 @Component({
@@ -111,7 +111,7 @@ export class TesztComponent implements OnInit {
 ```
 Ennek alapján az *app-teszt* "tag"-gel lehet használni/megjeleníteni a komponenst.
 Minta:
-```
+```html
 <app-teszt></app-teszt>
 ```
 

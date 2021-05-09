@@ -1,6 +1,6 @@
 ## *package.json* tartalma
 A fájl tartalma:
-```
+```json
 {
   "name": "e-munkalap",
   "version": "0.0.0",
