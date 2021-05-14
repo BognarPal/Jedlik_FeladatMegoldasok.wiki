@@ -32,12 +32,20 @@ Az ASP .Net Core beépített authorizációs rendszerét fogja a program haszná
 - **admin**: joga lesz:
    - étlapra új pizzát felvinni, módosítani, törölni
    - árakat kezelni
+   - dolgozók adatait, szerepeit kezelni
 - **kitchen**: joga lesz:
    - el nem készült rendeléseket listázni
    - elkészült rendelést a futár felé átadni
 - **courier**: joga lesz:
     - rendelés teljesítését rögzíteni
 
+
 ---
 ### Megvalósítás
+A megvalósításról kicsit részletesebb cikk [itt](https://dotnetcorecentral.com/blog/authentication-handler-in-asp-net-core/) olvasható. (A cikk alján van link videóra és forráskódra is.)
+
+
+Ezt a dokumentumot még a tervezési fázisba sorolnám, ezért a konkrét megoldást egy későbbi cikkben írom le.
+
+[Következő - adatbázis létrehozása](ASP-Net-Core-Angular-adatbázis)
 

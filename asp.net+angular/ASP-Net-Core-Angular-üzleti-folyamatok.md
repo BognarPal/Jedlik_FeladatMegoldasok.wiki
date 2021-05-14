@@ -21,7 +21,6 @@ namespace pizzeria.data.interfaces.models
         string Description { get; set; }
         List<byte[]> Pictures { get; set; }
         List<IPizzaTag> Tags { get; set; }
-        decimal Price(DateTime date);
     }
 } }
 }
@@ -60,7 +59,6 @@ namespace pizzeria.data.interfaces.models
         string Description { get; set; }
         List<byte[]> Pictures { get; set; }
         List<IPizzaTag> Tags { get; set; }
-        decimal Price(DateTime date);
     }
 }
 ```
@@ -113,6 +111,7 @@ namespace pizzeria.data.interfaces.operations
         IPizza UpdatePrice(int pizzaId, DateTime fromDate, decimal newPrice);
         IPizza RemoveLastPrice(int pizzaId);
         List<IPizzaPrice> GetPrices(int pizzaId);
+        decimal? GetPrice(int pizzaId, DateTime date);
     }
 }
 ```
@@ -187,7 +186,19 @@ namespace pizzeria.data.interfaces.models
     }
 }
 ```
-Nézzük a múveleteket, a CRUD műveletek kívül itt még az időpontok frissítését végző metódusokat is definiálni kell:
+Az ügyfelek esetében is szükség lesz repository-ra. Egyenlőre nem jut eszembe a CRUD műveleteken kívül egyéb funkció.
+```cs
+using pizzeria.data.interfaces.models;
+
+namespace pizzeria.data.interfaces.operations
+{
+    public interface ICustomerRepository: IGenericRepository<ICustomer>
+    {
+
+    }
+}
+```
+A rendelések esetében CRUD műveletek kívül még az időpontok frissítését végző metódusokat is definiálni kell:
 ```cs
 using pizzeria.data.interfaces.models;
 using System.Collections.Generic;
@@ -204,6 +215,93 @@ namespace pizzeria.data.interfaces.operations
 }
 ```
 ---
+### Jogosultsági rendszer
+Kezdjük itt is a modellekkel. Az ügyfelekre vonatkozó interface már kész van, szükség van még a dolgozókra:
+```cs
+using System.Collections.Generic;
+
+namespace pizzeria.data.interfaces.models
+{
+    public interface IEmployee: IEntity
+    {
+        string Name { get; set; }
+        string Email { get; set; }
+        string PasswordHash { get; set; }
+        string Phone { get; set; }
+        List<IRole> Roles { get; set; }
+    }
+}
+```
+Rögtön látszik, hogy vannak közös mezők az ügyfelekkel (az első négy biztosan, de ha jól megnézem, akkor mind az öt), ezek a mezők (részben) arra kellenek, hogy a felhasználó azonosítás elvégezhető legyen. Ezért ezeket szerintem érdemes kiemelni:
+```cs
+using System.Collections.Generic;
+
+namespace pizzeria.data.interfaces.models
+{
+    public interface IUser: IEntity
+    {
+        string Name { get; set; }
+        string Email { get; set; }
+        string PasswordHash { get; set; }
+        string Phone { get; set; }
+        List<IRole> Roles { get; set; }
+    }
+}
+```
+Ezek után a dolgozókból nem maradt semmi, mégis megtartanám az interface-t, mert később szükség lehet olyan információk tárolására, amik dolgozó specifikusak (pl.: órabér, stb...):
+```cs
+namespace pizzeria.data.interfaces.models
+{
+    public interface IEmployee: IEntity, IUser
+    {
+        
+    }
+}
+```
+Egy kicsit az ügyfelekre vontatkozó modellt is át kell alakítani:
+```cs
+using System.Collections.Generic;
+
+namespace pizzeria.data.interfaces.models
+{
+    public interface ICustomer: IEntity, IUser
+    {
+        IAddress PrimaryAddress { get; set; }
+        List<IAddress> Addresses { get; set; }
+        List<IOrder> PreviousOrders { get; set; }
+    }
+}
+```
+
+Nézzük a jogosultságkezeléshez kapcsolódó repository-t:
+```cs
+using pizzeria.data.interfaces.models;
+
+namespace pizzeria.data.interfaces.operations
+{
+    public interface IAuthRepository : IGenericRepository<IUser>
+    {
+        IUser AuthenticateUser(IUser user);
+    }
+}
+```
+Hiányzik még a dolgozók CRUD műveleteit végző repository:
+```cs
+using pizzeria.data.interfaces.models;
+
+namespace pizzeria.data.interfaces.operations
+{
+    public interface IEmployeeRepository : IGenericRepository<IEmployee>
+    {
+
+    }
+}
+```
+
+---
 Egy gyors ellenőrzés után úgy tűnik, a definiált műveletek segítségével meg lehet oldani az ügyfél által definiált funkciókat.
+
+
+
 
 [Következő - Jogosultsági rendszer kialakítása](ASP-Net-Core-Angular-jogosultsági-rendszer)
