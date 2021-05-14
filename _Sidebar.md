@@ -1,4 +1,4 @@
-##Angular
+### Angular
 - [Előfeltételek](angular-előfeltételek)
 - [Keretrendszer telepítése](angular-telepítése) 
 - [Új alkalmazás létrehozása](Angular-új-alkalmazás) 
@@ -7,7 +7,7 @@
 - [Direktívák](Angular-directives)
 - [Routing](Angular-routing)
 
-##Minta projekt: pizzéria
+### Minta projekt: pizzéria
 - [Feladat definicója](ASP-Net-Core-Angular-feladat-definíció)
 - [Első indítás](ASP-Net-Core-Angular-projekt-első-indítás)
 - [Folyamatok tervezése](ASP-Net-Core-Angular-üzleti-folyamatok)
